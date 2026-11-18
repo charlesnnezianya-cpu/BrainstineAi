@@ -1,0 +1,19 @@
+[functions.summarize]
+verify_jwt = true
+entrypoint = "./functions/summarize/index.ts"
+
+[functions.follow-up]
+verify_jwt = true
+entrypoint = "./functions/follow-up/index.ts"
+
+[functions.transcribe]
+verify_jwt = true
+entrypoint = "./functions/transcribe/index.ts"
+
+[functions.generate-quiz]
+verify_jwt = true
+entrypoint = "./functions/generate-quiz/index.ts"
+
+[functions.grade-exam]
+verify_jwt = true
+entrypoint = "./functions/grade-exam/index.ts"

@@ -1,0 +1,25 @@
+{
+  "projectId": "73022956",
+  "functions": {
+    "follow-up": {
+      "hasChanged": false,
+      "hash": "8fa5c824ffc3adb9b88ffee39132d05ce5fde776995f93bd610f624a7af0b174"
+    },
+    "summarize": {
+      "hasChanged": false,
+      "hash": "876222d47ded75b1ac84eab462ed076479292853b99a6c0fb0a6ceb758e51feb"
+    },
+    "transcribe": {
+      "hasChanged": false,
+      "hash": "e563dc9d69114e4b56d8653cb065acc5a6b0f2af3a098d98b55d8e2c4cecb30a"
+    },
+    "generate-quiz": {
+      "hasChanged": false,
+      "hash": "12416590fff48815d307404171900ef1f81ebb808e72ff61f86af5e728d5cc90"
+    },
+    "grade-exam": {
+      "hasChanged": false,
+      "hash": "78e446ea7605f105cb1e004645774160de650b04788d62b54b653fa85aa7a528"
+    }
+  }
+}
